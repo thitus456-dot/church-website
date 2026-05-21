@@ -1,0 +1,1401 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Optimization -->
+    <title>คริสตจักร theALL Chiang Mai - ที่ซึ่งทุกคนคือครอบครัว | theALL Christian Church</title>
+    <meta name="description" content="ยินดีต้อนรับสู่คริสตจักร theALL เชียงใหม่ คริสตจักรที่มีชีวิต ขับเคลื่อนด้วยพระวิญญาณบริสุทธิ์ และเปิดกว้างสำหรับทุกคน ร่วมเป็นส่วนหนึ่งของครอบครัว พัฒนาความเป็นผู้นำ และเชื่อมสัมพันธ์ใน theALL Clubs วันอาทิตย์นี้">
+    <meta name="keywords" content="คริสตจักร, เชียงใหม่, คริสตจักรเชียงใหม่, คริสเตียน, โบสถ์เชียงใหม่, theALL Church, theALL Christian Church, นมัสการ, กลุ่มแคร์, เรียนภาษาอังกฤษฟรี, บอร์ดเกมเชียงใหม่">
+    <meta name="author" content="theALL Christian Church">
+    
+    <!-- Open Graph Metadata for Social Sharing -->
+    <meta property="og:title" content="คริสตจักร theALL Chiang Mai - Welcome Home">
+    <meta property="og:description" content="ที่ซึ่งทุกคนคือครอบครัว ค้นพบจุดมุ่งหมาย และเติบโตไปด้วยกัน นมัสการวันอาทิตย์ เวลา 10:00 น.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1544427920-c49ccfb85579?q=80&w=1200">
+    <meta property="og:url" content="https://theallchurch.org">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts: Cormorant Garamond for elegant serif headers, Prompt for modern premium Thai/English sans-serif text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Prompt:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Prompt', 'sans-serif'],
+                        serif: ['Cormorant Garamond', 'serif'],
+                    },
+                    colors: {
+                        sapphire: {
+                            50: '#f0f4f8',
+                            100: '#d9e2ec',
+                            200: '#bcccdc',
+                            300: '#9fb3c8',
+                            400: '#829ab1',
+                            500: '#627d98',
+                            600: '#486581',
+                            700: '#334e68',
+                            800: '#1b365d', // Deep Premium Sapphire
+                            900: '#0d1b2a', // Rich Navy Black Base
+                            950: '#070f18',
+                        },
+                        pearl: {
+                            50: '#fdfbf7',  // Soft warm pearl cream
+                            100: '#f7f4ea',
+                            200: '#eee9d6',
+                            300: '#e1d8bc',
+                            400: '#cca885',
+                        },
+                        gold: {
+                            50: '#fdfbf7',
+                            100: '#f9f5e3',
+                            200: '#f3e9c5',
+                            300: '#e9d697',
+                            400: '#dec267',
+                            500: '#d4af37', // Elegant Metallic Gold
+                            600: '#bca03f',
+                            700: '#9d8332',
+                            800: '#c5a880', // Champagne Accent Gold
+                            900: '#8e7544', // Warm bronze gold
+                        }
+                    },
+                    boxShadow: {
+                        'premium': '0 20px 40px -15px rgba(13, 27, 42, 0.08)',
+                        'gold-glow': '0 0 30px rgba(212, 175, 55, 0.15)',
+                        'glass': '0 8px 32px 0 rgba(13, 27, 42, 0.05)',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- AlpineJS for advanced micro-interactions and modal state management -->
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <!-- FontAwesome 6.4.0 for stunning UI Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Theme Stylesheet -->
+    <link rel="stylesheet" href="index.css">
+    
+    <style>
+        .glass-nav {
+            background: rgba(253, 251, 247, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .glass-card {
+            background: rgba(253, 251, 247, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(225, 216, 188, 0.4);
+        }
+        .glass-dark-card {
+            background: rgba(27, 54, 93, 0.4);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+        }
+        .hero-overlay {
+            background: linear-gradient(to bottom, rgba(13, 27, 42, 0.2) 0%, rgba(13, 27, 42, 0.85) 70%, rgba(13, 27, 42, 0.98) 100%);
+        }
+        .text-glow-gold {
+            text-shadow: 0 0 30px rgba(212, 175, 55, 0.3);
+        }
+        .text-glow-white {
+            text-shadow: 0 0 40px rgba(255, 255, 255, 0.15);
+        }
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-pearl-50 font-sans text-sapphire-900 antialiased overflow-x-hidden" 
+      x-data="{ 
+          currentLang: 'th',
+          mobileMenuOpen: false, 
+          modalOpen: false, 
+          modalType: '', 
+          prayerSubmitted: false, 
+          visitSubmitted: false, 
+          activeTab: 'promptpay',
+          visitForm: {
+              name: '',
+              phone: '',
+              club: '',
+              time: '10:00',
+              attendees: '1',
+              kids: false
+          },
+          prayerForm: {
+              name: '',
+              request: '',
+              confidential: false
+          }
+      }">
+
+    <!-- 🟢 TOP LIVE STREAM ANNOUNCEMENT -->
+    <div id="top-announcement" class="bg-sapphire-950 text-white py-3 px-4 text-center text-xs md:text-sm font-medium relative z-50 border-b border-sapphire-800/60 flex items-center justify-center gap-2">
+        <span class="inline-flex items-center gap-1.5">
+            <span class="relative flex h-2.5 w-2.5">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-gold-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-gold-500"></span>
+            </span>
+            <span class="font-semibold text-gold-500 uppercase tracking-widest text-[10px] mr-1.5">Live Broadcast</span>
+            <span class="text-sapphire-200" x-show="currentLang === 'th'">ทีวีออนไลน์และถ่ายทอดสดรอบนมัสการวันอาทิตย์นี้:</span>
+            <span class="text-sapphire-200" x-show="currentLang === 'en'" style="display: none;">Watch Sunday worship service live broadcast online:</span>
+        </span>
+        <button @click="modalOpen = true; modalType = 'live'" class="text-gold-500 hover:text-gold-400 font-bold transition-all ml-1.5 flex items-center gap-1 hover:underline">
+            <span x-show="currentLang === 'th'">เข้าร่วมรับชม</span>
+            <span x-show="currentLang === 'en'" style="display: none;">Watch Now</span>
+            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+        </button>
+    </div>
+
+    <!-- 🟢 HEADER & NAVIGATION -->
+    <header id="main-navigation" class="sticky top-0 z-40 w-full glass-nav border-b border-pearl-200/50 shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-24">
+                
+                <!-- Elegant Modern Logo -->
+                <a href="#" class="flex items-center gap-3.5 group">
+                    <div class="bg-sapphire-900 border border-gold-500/30 text-gold-500 w-12 h-12 rounded-2xl flex items-center justify-center group-hover:bg-gold-500 group-hover:text-sapphire-950 transition-all duration-500 shadow-md">
+                        <!-- Custom Modern Cross + Open Door SVG Logo -->
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="font-serif font-semibold text-2xl tracking-wide text-sapphire-900 group-hover:text-gold-700 transition-colors">theALL</span>
+                        <span class="block text-[8px] tracking-[0.3em] text-sapphire-400 uppercase font-extrabold">Christian Church</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Menu -->
+                <nav class="hidden lg:flex items-center gap-10">
+                    <a href="#new-here" class="text-xs uppercase tracking-widest font-semibold text-sapphire-500 hover:text-gold-700 transition-colors">
+                        <span x-show="currentLang === 'th'">ครั้งแรก? (New Here)</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">New Here?</span>
+                    </a>
+                    <a href="#all-clubs" class="text-xs uppercase tracking-widest font-semibold text-sapphire-500 hover:text-gold-700 transition-colors">
+                        <span x-show="currentLang === 'th'">คลับสัมพันธ์ (Clubs)</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Clubs</span>
+                    </a>
+                    <a href="#watch" class="text-xs uppercase tracking-widest font-semibold text-sapphire-500 hover:text-gold-700 transition-colors">
+                        <span x-show="currentLang === 'th'">บทเรียน (Messages)</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Messages</span>
+                    </a>
+                    <a href="#give" class="text-xs uppercase tracking-widest font-semibold text-sapphire-500 hover:text-gold-700 transition-colors">
+                        <span x-show="currentLang === 'th'">ถวาย (Generosity)</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Generosity</span>
+                    </a>
+                    <a href="#locations" class="text-xs uppercase tracking-widest font-semibold text-sapphire-500 hover:text-gold-700 transition-colors">
+                        <span x-show="currentLang === 'th'">ติดต่อเรา</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Contact Us</span>
+                    </a>
+                </nav>
+
+                <!-- Language Switcher & Action Button -->
+                <div class="hidden lg:flex items-center gap-6">
+                    
+                    <!-- Premium Language Selector (TH/EN Toggle) -->
+                    <div class="flex items-center bg-sapphire-950/5 rounded-full p-1 border border-pearl-200 shadow-inner">
+                        <button @click="currentLang = 'th'" :class="currentLang === 'th' ? 'bg-sapphire-900 text-white font-bold' : 'text-sapphire-400 hover:text-sapphire-800'" class="px-3.5 py-1.5 rounded-full text-[10px] uppercase tracking-wider transition-all duration-300">TH</button>
+                        <button @click="currentLang = 'en'" :class="currentLang === 'en' ? 'bg-sapphire-900 text-white font-bold' : 'text-sapphire-400 hover:text-sapphire-800'" class="px-3.5 py-1.5 rounded-full text-[10px] uppercase tracking-wider transition-all duration-300">EN</button>
+                    </div>
+
+                    <button @click="modalOpen = true; modalType = 'visit'" class="bg-sapphire-900 hover:bg-gold-500 text-white hover:text-sapphire-950 px-6 py-3.5 rounded-full text-xs uppercase tracking-widest font-semibold shadow-premium hover:shadow-gold-glow transition-all duration-500 border border-gold-500/20">
+                        <span x-show="currentLang === 'th'">วางแผนมาร่วมงาน (VIP Pass)</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Plan Your Visit (VIP Pass)</span>
+                    </button>
+                </div>
+
+                <!-- Mobile Header Area (Hamburger + Mobile Language Switcher) -->
+                <div class="lg:hidden flex items-center gap-4">
+                    
+                    <!-- Mobile Language Switcher -->
+                    <div class="flex items-center bg-sapphire-950/5 rounded-full p-0.5 border border-pearl-200 shadow-inner">
+                        <button @click="currentLang = 'th'" :class="currentLang === 'th' ? 'bg-sapphire-900 text-white font-bold' : 'text-sapphire-400'" class="px-2.5 py-1 rounded-full text-[9px] uppercase tracking-wider transition-all duration-200">TH</button>
+                        <button @click="currentLang = 'en'" :class="currentLang === 'en' ? 'bg-sapphire-900 text-white font-bold' : 'text-sapphire-400'" class="px-2.5 py-1 rounded-full text-[9px] uppercase tracking-wider transition-all duration-200">EN</button>
+                    </div>
+
+                    <button @click="mobileMenuOpen = !mobileMenuOpen" class="text-sapphire-900 p-2 focus:outline-none" aria-label="Toggle Navigation Menu" id="mobile-menu-btn">
+                        <i x-show="!mobileMenuOpen" class="fa-solid fa-bars-staggered text-2xl transition-all"></i>
+                        <i x-show="mobileMenuOpen" class="fa-solid fa-xmark text-2xl transition-all" style="display: none;"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Sidebar Navigation -->
+        <div x-show="mobileMenuOpen" 
+             x-transition:enter="transition ease-out duration-300"
+             x-transition:enter-start="opacity-0 -translate-y-4"
+             x-transition:enter-end="opacity-100 translate-y-0"
+             x-transition:leave="transition ease-in duration-200"
+             x-transition:leave-start="opacity-100 translate-y-0"
+             x-transition:leave-end="opacity-0 -translate-y-4"
+             class="lg:hidden bg-pearl-50 border-b border-pearl-200/50 absolute left-0 w-full shadow-2xl z-30" style="display: none;">
+            <div class="px-6 pt-4 pb-8 space-y-4">
+                <a @click="mobileMenuOpen = false" href="#new-here" class="block py-3 text-sm uppercase tracking-widest font-semibold text-sapphire-700 border-b border-pearl-200/20 hover:text-gold-700 transition-colors">
+                    <span x-show="currentLang === 'th'">ครั้งแรก? (New Here)</span>
+                    <span x-show="currentLang === 'en'" style="display: none;">New Here?</span>
+                </a>
+                <a @click="mobileMenuOpen = false" href="#all-clubs" class="block py-3 text-sm uppercase tracking-widest font-semibold text-sapphire-700 border-b border-pearl-200/20 hover:text-gold-700 transition-colors">
+                    <span x-show="currentLang === 'th'">คลับสัมพันธ์ (Clubs)</span>
+                    <span x-show="currentLang === 'en'" style="display: none;">Clubs</span>
+                </a>
+                <a @click="mobileMenuOpen = false" href="#watch" class="block py-3 text-sm uppercase tracking-widest font-semibold text-sapphire-700 border-b border-pearl-200/20 hover:text-gold-700 transition-colors">
+                    <span x-show="currentLang === 'th'">บทเรียน (Messages)</span>
+                    <span x-show="currentLang === 'en'" style="display: none;">Messages</span>
+                </a>
+                <a @click="mobileMenuOpen = false" href="#give" class="block py-3 text-sm uppercase tracking-widest font-semibold text-sapphire-700 border-b border-pearl-200/20 hover:text-gold-700 transition-colors">
+                    <span x-show="currentLang === 'th'">ถวายทรัพย์ (Giving)</span>
+                    <span x-show="currentLang === 'en'" style="display: none;">Giving</span>
+                </a>
+                <a @click="mobileMenuOpen = false" href="#locations" class="block py-3 text-sm uppercase tracking-widest font-semibold text-sapphire-700 border-b border-pearl-200/20 hover:text-gold-700 transition-colors">
+                    <span x-show="currentLang === 'th'">ติดต่อเรา (Locations)</span>
+                    <span x-show="currentLang === 'en'" style="display: none;">Locations & Contact</span>
+                </a>
+                <div class="pt-4">
+                    <button @click="mobileMenuOpen = false; modalOpen = true; modalType = 'visit'" class="w-full bg-sapphire-900 hover:bg-gold-500 text-white text-center py-4 rounded-full text-xs uppercase tracking-widest font-semibold shadow-md transition-all border border-gold-500/20">
+                        <span x-show="currentLang === 'th'">วางแผนมาร่วมงาน (VIP Pass)</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Plan Your Visit (VIP Pass)</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 🟢 HERO SECTION -->
+    <section id="hero-section" class="relative min-h-[92vh] flex items-center justify-center overflow-hidden bg-sapphire-900">
+        <!-- Luxury Atmospheric Chiang Mai Sanctuary Light Backdrop -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1544427920-c49ccfb85579?q=80&w=1920" 
+                 alt="คริสตจักร theALL บรรยากาศแห่งความรักและการต้อนรับ" 
+                 class="w-full h-full object-cover opacity-35 scale-100 animate-[pulse_12s_infinite_ease-in-out]">
+            <div class="absolute inset-0 hero-overlay"></div>
+        </div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-6 lg:px-8 text-center text-white py-20 flex flex-col items-center">
+            
+            <!-- Bilingual Accent Badge -->
+            <div class="inline-flex items-center gap-2 bg-white/5 border border-white/10 px-5 py-2.5 rounded-full text-xs font-semibold tracking-[0.2em] text-gold-500 mb-8 uppercase text-glow-gold">
+                <i class="fa-solid fa-church text-[10px]"></i> 
+                <span x-show="currentLang === 'th'">ที่ซึ่งทุกคนคือครอบครัว • ยินดีต้อนรับกลับบ้าน</span>
+                <span x-show="currentLang === 'en'" style="display: none;">Where ALL are Family • Welcome Home</span>
+            </div>
+            
+            <!-- Majestic Serif Bilingual Header -->
+            <h1 class="font-serif italic font-light text-5xl sm:text-6xl md:text-8xl tracking-wide leading-tight max-w-4xl mb-6 text-glow-white">
+                <span x-show="currentLang === 'th'">คริสตจักร theALL</span>
+                <span x-show="currentLang === 'en'" style="display: none;">theALL Church</span>
+                <br>
+                <span class="font-sans font-extrabold not-italic text-transparent bg-clip-text bg-gradient-to-r from-pearl-100 via-gold-500 to-pearl-300">
+                    <span x-show="currentLang === 'th'">ที่ซึ่งทุกคนคือครอบครัว</span>
+                    <span x-show="currentLang === 'en'" style="display: none;">Where ALL are Family</span>
+                </span>
+            </h1>
+
+            <p class="text-sm sm:text-base md:text-lg text-pearl-100 max-w-2xl font-light mb-12 leading-relaxed tracking-wide">
+                <span x-show="currentLang === 'th'">ไม่ว่าคุณจะอยู่ที่ใดในเส้นทางแห่งความเชื่อ คุณคือคนสำคัญของเรา ค้นพบการเติบโตผ่านสายสัมพันธ์ที่แท้จริง ชีวิตที่ขับเคลื่อนด้วยพลังของพระวิญญาณบริสุทธิ์ และก้าวไปสู่จุดมุ่งหมายชีวิตร่วมกัน</span>
+                <span x-show="currentLang === 'en'" style="display: none;">No matter where you are in your faith journey, you belong here. Experience growth through authentic relationships, a life filled with the Holy Spirit's power, and walk into your God-given purpose together.</span>
+            </p>
+
+            <!-- Sunday Service Schedule & Physical Coordinates Card -->
+            <div class="glass-dark-card text-white p-8 md:p-10 rounded-[32px] max-w-3xl w-full shadow-2xl mb-6 text-left border border-white/10 shadow-gold-glow/5">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 border-b border-white/10 pb-6 mb-6">
+                    <div class="space-y-1">
+                        <span class="text-[10px] uppercase font-extrabold tracking-widest text-gold-500">
+                            <span x-show="currentLang === 'th'">Sunday Service | รอบนมัสการ</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">Sunday Service Schedule</span>
+                        </span>
+                        <h3 class="font-serif italic font-medium text-2xl md:text-3xl text-pearl-50">
+                            <span x-show="currentLang === 'th'">วันอาทิตย์ เวลา 10:00 น.</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">Sundays at 10:00 AM</span>
+                        </h3>
+                        <p class="text-[11px] text-pearl-300 font-light">
+                            <i class="fa-solid fa-mug-hot mr-1.5 text-gold-800"></i> 
+                            <span x-show="currentLang === 'th'">ร่วมดื่มกาแฟและสามัคคีธรรมได้ตั้งแต่เวลา 09:30 น.</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">Join coffee & fellowship starting from 09:30 AM.</span>
+                        </p>
+                    </div>
+                    <div class="space-y-1.5 md:text-right max-w-xs">
+                        <span class="text-[10px] uppercase font-extrabold tracking-widest text-gold-500">
+                            <span x-show="currentLang === 'th'">Chiang Mai Campus | ที่ตั้งคริสตจักร</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">Chiang Mai Campus | Location</span>
+                        </span>
+                        <h4 class="font-sans font-medium text-xs sm:text-sm text-pearl-100 leading-relaxed">
+                            <i class="fa-solid fa-map-location-dot text-gold-500 mr-1.5"></i>
+                            <span x-show="currentLang === 'th'">116, 33 หมู่ที่ 1 ถ. ช่างเคี่ยน ต.ช้างเผือก อ.เมือง จ.เชียงใหม่</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">116, 33 Moo 1 Chang Khian Road, Chang Phueak, Mueang Chiang Mai</span>
+                        </h4>
+                    </div>
+                </div>
+                
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button @click="modalOpen = true; modalType = 'visit'" class="flex-1 bg-gold-500 hover:bg-gold-400 text-sapphire-950 py-4 px-6 rounded-full text-xs uppercase tracking-widest font-bold transition-all duration-500 flex items-center justify-center gap-2 shadow-lg shadow-gold-500/20">
+                        <span x-show="currentLang === 'th'">ลงทะเบียนผู้มาเยือน (VIP Visit)</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Register VIP Visit</span>
+                        <i class="fa-solid fa-ticket"></i>
+                    </button>
+                    <a href="https://maps.google.com/?q=18.812328,98.956891" target="_blank" class="flex-1 bg-white/10 hover:bg-white/15 border border-white/10 text-pearl-100 py-4 px-6 rounded-full text-xs uppercase tracking-widest font-semibold transition-all duration-300 flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-location-arrow text-gold-500"></i>
+                        <span x-show="currentLang === 'th'">เปิด Google Maps นำทาง</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Open Google Maps Navigation</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🟢 "NEW HERE?" SECTION -->
+    <section id="new-here" class="py-24 md:py-32 bg-pearl-100/40 relative overflow-hidden">
+        <!-- Floating Ambient Blurs -->
+        <div class="absolute -top-40 -right-40 w-[600px] h-[600px] bg-pearl-200/40 rounded-full filter blur-3xl opacity-50 -z-10"></div>
+        <div class="absolute -bottom-40 -left-40 w-[600px] h-[600px] bg-gold-100/20 rounded-full filter blur-3xl opacity-50 -z-10"></div>
+
+        <div class="max-w-7xl mx-auto px-6 sm:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                
+                <!-- Editorial content (Left) -->
+                <div class="lg:col-span-7 space-y-8">
+                    <div class="space-y-3">
+                        <span class="text-gold-700 font-extrabold uppercase tracking-[0.25em] text-xs md:text-sm block">
+                            <span x-show="currentLang === 'th'">ครั้งแรกของเราใช่ไหม? (First Time Visiting?)</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">First Time Visiting?</span>
+                        </span>
+                        <h2 class="font-serif font-normal text-4xl sm:text-5xl md:text-6xl text-sapphire-900 tracking-wide leading-tight">
+                            <span x-show="currentLang === 'th'">ยินดีต้อนรับกลับบ้าน <br><span class="italic font-light">เราเตรียมที่นั่งพิเศษไว้ให้คุณแล้ว</span></span>
+                            <span x-show="currentLang === 'en'" style="display: none;">Welcome Home <br><span class="italic font-light">We've saved a seat especially for you.</span></span>
+                        </h2>
+                    </div>
+                    
+                    <p class="text-sapphire-700 text-sm sm:text-base leading-relaxed font-light">
+                        <span x-show="currentLang === 'th'">การก้าวเข้าสู่สถานที่ใหม่ๆ หรือคริสตจักรใหม่อาจทำให้รู้สึกประหม่า แต่ที่ คริสตจักร theALL เราต้องการให้คุณได้รับการต้อนรับอย่างอบอุ่นที่สุดเสมือนอยู่บ้าน เรามีทีมงานที่คอยต้อนรับ แนะนำพื้นที่ และช่วยเหลือทุกอย่างตั้งแต่เรื่องที่จอดรถ ไปจนถึงโปรแกรมการนมัสการ เพื่อให้คุณได้รับความประทับใจและความสบายใจสูงสุด</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Stepping into a new church can feel intimidating, but at theALL Church, we want you to feel right at home. From the moment you arrive, our dedicated host team is here to guide you, assist with parking, and make sure your worship experience is peaceful, welcoming, and inspiring.</span>
+                    </p>
+
+                    <!-- Feature List -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4">
+                        <div class="flex items-start gap-4">
+                            <div class="border border-gold-300 text-gold-500 w-12 h-12 rounded-2xl flex items-center justify-center flex-shrink-0 bg-white shadow-sm">
+                                <i class="fa-solid fa-coffee text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-sapphire-900 text-base">Sunday Morning Coffee</h4>
+                                <p class="text-sapphire-600 text-xs mt-1 leading-relaxed">
+                                    <span x-show="currentLang === 'th'">มาถึงก่อนเวลานมัสการสัก 30 นาที เพื่อดื่มด่ำกาแฟสดหอมกรุ่นและเค้กอร่อยๆ ฟรี ร่วมพูดคุยทำความรู้จักกันอย่างสบายๆ</span>
+                                    <span x-show="currentLang === 'en'" style="display: none;">Arrive 30 minutes early to enjoy premium aromatic coffee and fresh pastries for free in our relaxed fellowship lobby.</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="border border-gold-300 text-gold-500 w-12 h-12 rounded-2xl flex items-center justify-center flex-shrink-0 bg-white shadow-sm">
+                                <i class="fa-solid fa-users-viewfinder text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-sapphire-900 text-base">Come As You Are</h4>
+                                <p class="text-sapphire-600 text-xs mt-1 leading-relaxed">
+                                    <span x-show="currentLang === 'th'">ไม่มีข้อกำหนดการแต่งกาย ขอเพียงเป็นตัวคุณเองในแบบที่คุณรู้สึกผ่อนคลายและมีความสุขที่สุด ชุมชนของเราต้อนรับทุกคนอย่างเท่าเทียม</span>
+                                    <span x-show="currentLang === 'en'" style="display: none;">Come as you are. There's no formal dress code, just a welcoming community of real people sharing love.</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="border border-gold-300 text-gold-500 w-12 h-12 rounded-2xl flex items-center justify-center flex-shrink-0 bg-white shadow-sm">
+                                <i class="fa-solid fa-face-smile-wink text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-sapphire-900 text-base">Safe & Friendly Environment</h4>
+                                <p class="text-sapphire-600 text-xs mt-1 leading-relaxed">
+                                    <span x-show="currentLang === 'th'">สำหรับเด็กๆ และครอบเรามีโปรแกรมกิจกรรมและการดูแลเพื่อส่งเสริมความรู้ ความสนุก และความปลอดภัยสำหรับเด็กทุกวัย</span>
+                                    <span x-show="currentLang === 'en'" style="display: none;">For children and families, we provide dedicated educational programs and safe zones ensuring a fun and secure space.</span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="border border-gold-300 text-gold-500 w-12 h-12 rounded-2xl flex items-center justify-center flex-shrink-0 bg-white shadow-sm">
+                                <i class="fa-solid fa-car text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-sapphire-900 text-base">Convenient Parking</h4>
+                                <p class="text-sapphire-600 text-xs mt-1 leading-relaxed">
+                                    <span x-show="currentLang === 'th'">มีลานจอดรถที่สะดวกและปลอดภัย ทีมจอดรถของเราพร้อมให้การต้อนรับตั้งแต่วินาทีแรกที่คุณเดินทางเข้ามาในพื้นที่คริสตจักร</span>
+                                    <span x-show="currentLang === 'en'" style="display: none;">We have secure, spacious parking spots. Our hospitality parking team will assist you the moment you enter our campus.</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-6">
+                        <button @click="modalOpen = true; modalType = 'visit'" class="bg-sapphire-900 hover:bg-gold-500 text-white hover:text-sapphire-950 py-4.5 px-8 rounded-full text-xs uppercase tracking-widest font-semibold shadow-premium hover:shadow-gold-glow transition-all duration-500 inline-flex items-center gap-2 border border-gold-500/20">
+                            <span x-show="currentLang === 'th'">ลงทะเบียนผู้มาเยือนกับเรา</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">Register Your Visit with Us</span>
+                            <i class="fa-solid fa-arrow-right-long"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Portrait Graphic & Vision Layout (Right) -->
+                <div class="lg:col-span-5 relative flex justify-center">
+                    <div class="relative w-full max-w-[380px] aspect-[4/5] rounded-[48px] overflow-hidden shadow-2xl z-10 border-[6px] border-white bg-pearl-200">
+                        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=800" 
+                             alt="รอยยิ้มและการต้อนรับที่คริสตจักร theALL" 
+                             class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-sapphire-950/95 via-sapphire-900/30 to-transparent flex items-end p-8">
+                            <div class="text-white space-y-2">
+                                <p class="text-[9px] uppercase font-bold text-gold-500 tracking-[0.25em]">Our Philosophy</p>
+                                <h3 class="font-serif text-lg md:text-xl italic font-light text-pearl-100">
+                                    <span x-show="currentLang === 'th'">"ที่ คริสตจักร theALL คุณสามารถเข้ามาเป็นส่วนหนึ่งของครอบครัวเราได้ทันทีก่อนที่คุณจะเริ่มเข้าใจความเชื่อด้วยซ้ำ"</span>
+                                    <span x-show="currentLang === 'en'" style="display: none;">"At theALL Church, you belong before you believe. We welcome everyone with open arms."</span>
+                                </h3>
+                                <p class="text-[10px] text-pearl-300">— <span x-show="currentLang === 'th'">อ.โอฬาริก ศรีวงศ์</span><span x-show="currentLang === 'en'" style="display: none;">Pastor Olarik Sriwong</span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Luxury gold frame accent background -->
+                    <div class="absolute -bottom-6 -right-6 w-full max-w-[340px] aspect-[4/5] border-2 border-gold-500/30 rounded-[48px] -z-10 hidden sm:block transform translate-x-2 translate-y-2"></div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 🟢 THEALL CLUBS SECTION -->
+    <section id="all-clubs" class="py-24 md:py-32 bg-sapphire-900 text-white relative overflow-hidden">
+        <!-- Glowing Ambient Gradients -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-sapphire-800/30 rounded-full filter blur-3xl opacity-80 -z-10"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 sm:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto space-y-4 mb-20">
+                <span class="text-gold-500 font-extrabold uppercase tracking-[0.25em] text-xs md:text-sm block">
+                    <span x-show="currentLang === 'th'">theALL Experience | คลับสัมพันธ์</span>
+                    <span x-show="currentLang === 'en'" style="display: none;">theALL Experience | Community Connection</span>
+                </span>
+                <h2 class="font-serif font-light text-4xl sm:text-5xl md:text-6xl text-white tracking-wide">
+                    <span x-show="currentLang === 'th'">พบกับความสุขใน <span class="italic font-normal text-gold-500">theALL Clubs</span></span>
+                    <span x-show="currentLang === 'en'" style="display: none;">Discover Joy in <span class="italic font-normal text-gold-500">theALL Clubs</span></span>
+                </h2>
+                <p class="text-sapphire-200 text-xs sm:text-sm md:text-base font-light">
+                    <span x-show="currentLang === 'th'">เราเชื่อในการสร้างมิตรภาพและความสัมพันธ์ผ่านกิจกรรมที่หลากหลาย ค้นหาความชอบ ทักษะ และเพื่อนใหม่ในคลับกิจกรรมประจำสัปดาห์ของเรา</span>
+                    <span x-show="currentLang === 'en'" style="display: none;">We believe in building friendships and genuine connections through various activities. Find your passion, learn skills, and make lifelong friends in our weekly clubs.</span>
+                </p>
+            </div>
+
+            <!-- Clubs Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+                
+                <!-- Club 1: Music -->
+                <div class="glass-dark-card rounded-[32px] p-6 flex flex-col justify-between hover:-translate-y-2.5 transition-all duration-500 group shadow-md hover:shadow-gold-glow/5">
+                    <div class="space-y-5">
+                        <div class="w-12 h-12 bg-white/5 border border-white/10 text-gold-500 rounded-2xl flex items-center justify-center group-hover:bg-gold-500 group-hover:text-sapphire-950 transition-colors">
+                            <i class="fa-solid fa-guitar text-base"></i>
+                        </div>
+                        <div class="space-y-2">
+                            <h3 class="font-semibold text-lg text-pearl-100 group-hover:text-gold-500 transition-colors">Music Club</h3>
+                            <p class="text-sapphire-200 text-xs leading-relaxed font-light">
+                                <span x-show="currentLang === 'th'">สำหรับผู้รักในเสียงเพลง เรียนรู้ทักษะ กีตาร์ กลอง คีย์บอร์ด ร้องเพลง และการนำนมัสการ</span>
+                                <span x-show="currentLang === 'en'" style="display: none;">For music enthusiasts. Learn acoustic/bass guitar, drums, keys, contemporary vocals, and worship leadership.</span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="pt-6 border-t border-white/5 mt-6 text-[10px] text-gold-500 flex justify-between items-center font-semibold">
+                        <span x-show="currentLang === 'th'">ทุกวันเสาร์ 15:00 น.</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Saturdays at 3:00 PM</span>
+                        <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <!-- Club 2: Board Games -->
+                <div class="glass-dark-card rounded-[32px] p-6 flex flex-col justify-between hover:-translate-y-2.5 transition-all duration-500 group shadow-md hover:shadow-gold-glow/5">
+                    <div class="space-y-5">
+                        <div class="w-12 h-12 bg-white/5 border border-white/10 text-gold-500 rounded-2xl flex items-center justify-center group-hover:bg-gold-500 group-hover:text-sapphire-950 transition-colors">
+                            <i class="fa-solid fa-dice text-base"></i>
+                        </div>
+                        <div class="space-y-2">
+                            <h3 class="font-semibold text-lg text-pearl-100 group-hover:text-gold-500 transition-colors">Board Games</h3>
+                            <p class="text-sapphire-200 text-xs leading-relaxed font-light">
+                                <span x-show="currentLang === 'th'">สนุกสนานไปกับบอร์ดเกมยอดฮิต สร้างทักษะการคิดวิเคราะห์ และมิตรภาพที่เปี่ยมไปด้วยรอยยิ้ม</span>
+                                <span x-show="currentLang === 'en'" style="display: none;">Have fun with popular board games, develop analytical planning skills, and enjoy a time filled with laughter and friendship.</span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="pt-6 border-t border-white/5 mt-6 text-[10px] text-gold-500 flex justify-between items-center font-semibold">
+                        <span x-show="currentLang === 'th'">ทุกวันเสาร์ 13:00 น.</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Saturdays at 1:00 PM</span>
+                        <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <!-- Club 3: Languages -->
+                <div class="glass-dark-card rounded-[32px] p-6 flex flex-col justify-between hover:-translate-y-2.5 transition-all duration-500 group shadow-md hover:shadow-gold-glow/5">
+                    <div class="space-y-5">
+                        <div class="w-12 h-12 bg-white/5 border border-white/10 text-gold-500 rounded-2xl flex items-center justify-center group-hover:bg-gold-500 group-hover:text-sapphire-950 transition-colors">
+                            <i class="fa-solid fa-language text-base"></i>
+                        </div>
+                        <div class="space-y-2">
+                            <h3 class="font-semibold text-lg text-pearl-100 group-hover:text-gold-500 transition-colors">Languages</h3>
+                            <p class="text-sapphire-200 text-xs leading-relaxed font-light">
+                                <span x-show="currentLang === 'th'">ฝึกฝนภาษาอังกฤษและภาษาอื่นๆ กับเจ้าของภาษาฟรี ในบรรยากาศที่แสนเป็นกันเอง</span>
+                                <span x-show="currentLang === 'en'" style="display: none;">Practice English speaking and conversational skills with native speakers for free in a relaxed, friendly setting.</span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="pt-6 border-t border-white/5 mt-6 text-[10px] text-gold-500 flex justify-between items-center font-semibold">
+                        <span x-show="currentLang === 'th'">ทุกวันอาทิตย์ 13:00 น.</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Sundays at 1:00 PM</span>
+                        <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <!-- Club 4: Sports -->
+                <div class="glass-dark-card rounded-[32px] p-6 flex flex-col justify-between hover:-translate-y-2.5 transition-all duration-500 group shadow-md hover:shadow-gold-glow/5">
+                    <div class="space-y-5">
+                        <div class="w-12 h-12 bg-white/5 border border-white/10 text-gold-500 rounded-2xl flex items-center justify-center group-hover:bg-gold-500 group-hover:text-sapphire-950 transition-colors">
+                            <i class="fa-solid fa-volleyball text-base"></i>
+                        </div>
+                        <div class="space-y-2">
+                            <h3 class="font-semibold text-lg text-pearl-100 group-hover:text-gold-500 transition-colors">Sports & Outing</h3>
+                            <p class="text-sapphire-200 text-xs leading-relaxed font-light">
+                                <span x-show="currentLang === 'th'">ส่งเสริมสุขภาพกายและใจผ่าน กีฬาฟุตบอล แบดมินตัน วิ่ง และการท่องเที่ยวปิคนิคธรรมชาติ</span>
+                                <span x-show="currentLang === 'en'" style="display: none;">Stay active and healthy! Participate in football matches, badminton, group running, and picnic excursions around Chiang Mai.</span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="pt-6 border-t border-white/5 mt-6 text-[10px] text-gold-500 flex justify-between items-center font-semibold">
+                        <span x-show="currentLang === 'th'">กิจกรรมจัดตามนัดหมาย</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Scheduled Outings</span>
+                        <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+                <!-- Club 5: Bible Study -->
+                <div class="glass-dark-card rounded-[32px] p-6 flex flex-col justify-between hover:-translate-y-2.5 transition-all duration-500 group shadow-md hover:shadow-gold-glow/5">
+                    <div class="space-y-5">
+                        <div class="w-12 h-12 bg-white/5 border border-white/10 text-gold-500 rounded-2xl flex items-center justify-center group-hover:bg-gold-500 group-hover:text-sapphire-950 transition-colors">
+                            <i class="fa-solid fa-book-open-reader text-base"></i>
+                        </div>
+                        <div class="space-y-2">
+                            <h3 class="font-semibold text-lg text-pearl-100 group-hover:text-gold-500 transition-colors">Bible & Life Care</h3>
+                            <p class="text-sapphire-200 text-xs leading-relaxed font-light">
+                                <span x-show="currentLang === 'th'">เรียนรู้ความจริงในพระคัมภีร์ผ่านกลุ่มย่อยที่อบอุ่น อธิษฐาน หนุนใจ และดูแลชีวิตของกันและกัน</span>
+                                <span x-show="currentLang === 'en'" style="display: none;">Explore biblical truths, ask questions, pray together, and support one another in warm and friendly home cell groups.</span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="pt-6 border-t border-white/5 mt-6 text-[10px] text-gold-500 flex justify-between items-center font-semibold">
+                        <span x-show="currentLang === 'th'">ทุกวันพุธ 19:30 น.</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Wednesdays at 7:30 PM</span>
+                        <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="mt-12 text-center">
+                <button @click="modalOpen = true; modalType = 'visit'" class="bg-gold-500 hover:bg-gold-400 text-sapphire-950 font-bold py-4 px-10 rounded-full text-xs uppercase tracking-widest transition-all duration-500 shadow-lg shadow-gold-500/20 inline-flex items-center gap-2">
+                    <span x-show="currentLang === 'th'">เลือกและเข้าร่วมคลับกับเราวันนี้</span>
+                    <span x-show="currentLang === 'en'" style="display: none;">Choose & Join a Club with Us Today</span>
+                    <i class="fa-solid fa-user-plus"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🟢 MODERN MEDIA GRID & WATCH SECTION -->
+    <section id="watch" class="py-24 md:py-32 bg-pearl-50 text-sapphire-900 relative">
+        <div class="max-w-7xl mx-auto px-6 sm:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-16 gap-8">
+                <div class="max-w-2xl space-y-4">
+                    <span class="text-gold-700 font-extrabold uppercase tracking-[0.25em] text-xs md:text-sm block">
+                        <span x-show="currentLang === 'th'">คลังบทเรียนและนมัสการ</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Watch Online & Library</span>
+                    </span>
+                    <h2 class="font-serif font-light text-4xl sm:text-5xl md:text-6xl text-sapphire-900 tracking-wide">
+                        <span x-show="currentLang === 'th'">พระคำเสริมสร้างจิตวิญญาณ <br>& <span class="italic font-light">บทเพลงแห่งความเชื่อ</span></span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Soul-Enriching Teachings <br>& <span class="italic font-light">Songs of Faith</span></span>
+                    </h2>
+                    <p class="text-sapphire-600 text-sm md:text-base font-light max-w-xl">
+                        <span x-show="currentLang === 'th'">รับฟังคำเทศนา ชุดบทเรียนเสริมสร้างชีวิตคริสเตียน และบทเพลงนมัสการล่าสุดจากทีม คริสตจักร theALL</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Listen to weekly sermons, Christian life enrichment study lessons, and contemporary worship tracks from theALL Worship team.</span>
+                    </p>
+                </div>
+                <div>
+                    <button @click="modalOpen = true; modalType = 'live'" class="bg-sapphire-900 hover:bg-gold-500 text-white hover:text-sapphire-950 py-4 px-8 rounded-full text-xs uppercase tracking-widest font-semibold shadow-premium transition-all duration-500 inline-flex items-center gap-2.5 border border-gold-500/20">
+                        <i class="fa-solid fa-circle-play text-red-500 animate-pulse"></i> 
+                        <span x-show="currentLang === 'th'">เข้าสู่หน้าถ่ายทอดสด</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Go to Live Stream</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Media Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                
+                <!-- Sermon Card 1 -->
+                <div class="bg-white rounded-[32px] overflow-hidden border border-pearl-200 shadow-premium group hover:-translate-y-2 transition-all duration-500">
+                    <div class="relative aspect-video overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1510519138101-570d1dca3d66?q=80&w=800" 
+                             alt="ภาพซีรีส์การเทศนา Living in the Spirit" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90">
+                        <div class="absolute inset-0 bg-sapphire-950/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <span class="bg-gold-500 text-sapphire-950 w-12 h-12 rounded-full flex items-center justify-center shadow-lg"><i class="fa-solid fa-play ml-1"></i></span>
+                        </div>
+                        <span class="absolute bottom-4 left-4 bg-sapphire-900 border border-gold-500/20 text-white text-[9px] font-extrabold px-3.5 py-1.5 rounded-full uppercase tracking-wider">New Series</span>
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <span class="text-[10px] font-bold text-gold-700 uppercase tracking-widest">Series: Living in the Spirit</span>
+                        <h3 class="font-serif font-semibold text-xl text-sapphire-900 group-hover:text-gold-700 transition-colors">
+                            <span x-show="currentLang === 'th'">การดำเนินชีวิตในพระวิญญาณบริสุทธิ์ในทุกๆ วัน</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">Living in the Holy Spirit Daily</span>
+                        </h3>
+                        <p class="text-sapphire-600 text-xs md:text-sm line-clamp-2 font-light leading-relaxed">
+                            <span x-show="currentLang === 'th'">โดย: อ.โอฬาริก ศรีวงศ์ | มาร่วมเรียนรู้ชีวิตที่มีชัยชนะ เหนือความกลัว ความกังวล ด้วยปัญญาและการทรงนำจากพระวิญญาณบริสุทธิ์</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">Speaker: Pastor Olarik Sriwong | Join us to learn how to live a victorious life over fear, doubt, and worry by the wisdom and power of the Holy Spirit.</span>
+                        </p>
+                        <div class="flex items-center justify-between pt-6 border-t border-pearl-200 text-[11px] text-sapphire-400">
+                            <span x-show="currentLang === 'th'">21 พฤษภาคม 2026</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">May 21, 2026</span>
+                            <span class="font-semibold text-gold-700 group-hover:underline">
+                                <span x-show="currentLang === 'th'">รับชมวีดีโอ</span>
+                                <span x-show="currentLang === 'en'" style="display: none;">Watch Video</span>
+                                <i class="fa-solid fa-chevron-right ml-1"></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sermon Card 2 -->
+                <div class="bg-white rounded-[32px] overflow-hidden border border-pearl-200 shadow-premium group hover:-translate-y-2 transition-all duration-500">
+                    <div class="relative aspect-video overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?q=80&w=800" 
+                             alt="ภาพซีรีส์ Stronger Together" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90">
+                        <div class="absolute inset-0 bg-sapphire-950/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <span class="bg-gold-500 text-sapphire-950 w-12 h-12 rounded-full flex items-center justify-center shadow-lg"><i class="fa-solid fa-play ml-1"></i></span>
+                        </div>
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <span class="text-[10px] font-bold text-gold-700 uppercase tracking-widest">Series: Stronger Together</span>
+                        <h3 class="font-serif font-semibold text-xl text-sapphire-900 group-hover:text-gold-700 transition-colors">
+                            <span x-show="currentLang === 'th'">เติบโตไปด้วยกันในพันธกิจและความเชื่อร่วมกัน</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">Growing Together in Shared Faith and Mission</span>
+                        </h3>
+                        <p class="text-sapphire-600 text-xs md:text-sm line-clamp-2 font-light leading-relaxed">
+                            <span x-show="currentLang === 'th'">โดย: อ.โอฬาริก ศรีวงศ์ | ก้าวข้ามผ่านช่วงเวลาที่ท้าทายด้วยพลังแห่งความสามัคคีธรรม การสนับสนุนกัน และความรักความผูกพันในพระคริสต์</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">Speaker: Pastor Olarik Sriwong | Walk through challenging seasons with strength derived from genuine Christian fellowship, supporting each other in unity.</span>
+                        </p>
+                        <div class="flex items-center justify-between pt-6 border-t border-pearl-200 text-[11px] text-sapphire-400">
+                            <span x-show="currentLang === 'th'">14 พฤษภาคม 2026</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">May 14, 2026</span>
+                            <span class="font-semibold text-gold-700 group-hover:underline">
+                                <span x-show="currentLang === 'th'">รับชมวีดีโอ</span>
+                                <span x-show="currentLang === 'en'" style="display: none;">Watch Video</span>
+                                <i class="fa-solid fa-chevron-right ml-1"></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sermon Card 3 -->
+                <div class="bg-white rounded-[32px] overflow-hidden border border-pearl-200 shadow-premium group hover:-translate-y-2 transition-all duration-500">
+                    <div class="relative aspect-video overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?q=80&w=800" 
+                             alt="ภาพบันทึกการนมัสการ theALL Overflow" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90">
+                        <div class="absolute inset-0 bg-sapphire-950/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <span class="bg-gold-500 text-sapphire-950 w-12 h-12 rounded-full flex items-center justify-center shadow-lg"><i class="fa-solid fa-play ml-1"></i></span>
+                        </div>
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <span class="text-[10px] font-bold text-gold-700 uppercase tracking-widest">Worship & Prayer</span>
+                        <h3 class="font-serif font-semibold text-xl text-sapphire-900 group-hover:text-gold-700 transition-colors">
+                            <span x-show="currentLang === 'th'">Worship Overflow: บันทึกเพลงนมัสการสดในคริสตจักร</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">Worship Overflow: Live Acoustic Recording Session</span>
+                        </h3>
+                        <p class="text-sapphire-600 text-xs md:text-sm line-clamp-2 font-light leading-relaxed">
+                            <span x-show="currentLang === 'th'">ศิลปิน: theALL Worship Team | สัมผัสบรรยากาศแห่งความเงียบสงบ ความซาบซึ้ง และเสียงเพลงอธิษฐานที่ปลอบประโลมจิตใจ</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">Artist: theALL Worship Team | Immerse yourself in our recent acoustic live recording session. Songs of deep gratitude and prayerful comfort.</span>
+                        </p>
+                        <div class="flex items-center justify-between pt-6 border-t border-pearl-200 text-[11px] text-sapphire-400">
+                            <span x-show="currentLang === 'th'">บันทึกการนมัสการสด</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">Live Acoustic Session</span>
+                            <span class="font-semibold text-gold-700 group-hover:underline">
+                                <span x-show="currentLang === 'th'">รับชมวีดีโอ</span>
+                                <span x-show="currentLang === 'en'" style="display: none;">Watch Video</span>
+                                <i class="fa-solid fa-chevron-right ml-1"></i>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 🟢 GIVE (ONLINE GENEROSITY) SECTION -->
+    <section id="give" class="py-24 md:py-32 bg-pearl-100 text-sapphire-900 border-y border-pearl-200/60 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-pearl-200/50 rounded-full filter blur-[100px] -z-10"></div>
+
+        <div class="max-w-4xl mx-auto px-6 sm:px-8 text-center space-y-8">
+            <span class="text-gold-700 font-extrabold uppercase tracking-[0.25em] text-xs md:text-sm block">
+                <span x-show="currentLang === 'th'">การถวายและการร่วมพันธกิจ</span>
+                <span x-show="currentLang === 'en'" style="display: none;">Generosity & Partnership</span>
+            </span>
+            <h2 class="font-serif font-normal text-4xl sm:text-5xl md:text-6xl text-sapphire-900 tracking-tight leading-tight">
+                <span x-show="currentLang === 'th'">การเป็นผู้ให้... เปลี่ยนแปลงชีวิตเรา <br><span class="italic font-light">และพันธกิจของพระเจ้า</span></span>
+                <span x-show="currentLang === 'en'" style="display: none;">Generosity changes our lives <br><span class="italic font-light">and builds God's Kingdom Ministry</span></span>
+            </h2>
+            <p class="text-sapphire-700 text-sm sm:text-base max-w-2xl mx-auto font-light leading-relaxed">
+                <span x-show="currentLang === 'th'">ขอขอบคุณสำหรับจิตใจอันเอื้อเฟื้อและการร่วมเป็นหุ้นส่วนกับ คริสตจักร theALL ทุกการถวายของท่านมีส่วนสำคัญในการสนับสนุนกลุ่มสโมสรความสัมพันธ์ พันธกิจเยาวชน งานช่วยเหลือสังคม และการประกาศข่าวประเสริฐในภาคเหนือของประเทศไทย</span>
+                <span x-show="currentLang === 'en'" style="display: none;">Thank you for your generous heart and financial partnership with theALL Church. Your tithes and offerings play a vital role in supporting relational clubs, youth outreach, community social aid, and spreading the Gospel across Northern Thailand.</span>
+            </p>
+            
+            <div class="flex flex-wrap justify-center gap-4 pt-4">
+                <button @click="modalOpen = true; modalType = 'give'" class="bg-sapphire-900 hover:bg-gold-500 text-white hover:text-sapphire-950 py-4.5 px-10 rounded-full text-xs uppercase tracking-widest font-semibold shadow-premium hover:shadow-gold-glow transition-all duration-500 inline-flex items-center gap-2 border border-gold-500/20">
+                    <i class="fa-solid fa-heart mr-1.5 text-gold-500"></i> 
+                    <span x-show="currentLang === 'th'">ร่วมถวายช่องทางออนไลน์</span>
+                    <span x-show="currentLang === 'en'" style="display: none;">Give Online Securely</span>
+                </button>
+            </div>
+            
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-2 sm:gap-6 pt-6 text-sapphire-500 text-xs">
+                <span>
+                    <i class="fa-solid fa-shield-halved text-gold-700 mr-1.5"></i> 
+                    <span x-show="currentLang === 'th'">การเข้ารหัสความปลอดภัย 256-bit SSL</span>
+                    <span x-show="currentLang === 'en'" style="display: none;">Secured with 256-bit SSL encryption</span>
+                </span>
+                <span class="hidden sm:inline">•</span>
+                <span>
+                    <span x-show="currentLang === 'th'">โอนเงินผ่านระบบธนาคารไทย หรือสแกน QR Code</span>
+                    <span x-show="currentLang === 'en'" style="display: none;">Transfer via standard Thai bank accounts or QR Code Scan</span>
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🟢 LOCATIONS SECTION -->
+    <section id="locations" class="py-24 md:py-32 bg-pearl-50">
+        <div class="max-w-7xl mx-auto px-6 sm:px-8">
+            <div class="text-center max-w-2xl mx-auto space-y-4 mb-20">
+                <span class="text-gold-700 font-extrabold uppercase tracking-[0.25em] text-xs md:text-sm block">
+                    <span x-show="currentLang === 'th'">ที่ตั้งและเวลาทำการ</span>
+                    <span x-show="currentLang === 'en'" style="display: none;">Location & Weekly Hours</span>
+                </span>
+                <h2 class="font-serif font-light text-4xl sm:text-5xl md:text-6xl text-sapphire-900 tracking-tight">
+                    <span x-show="currentLang === 'th'">ยินดีต้อนรับสู่ คริสตจักร theALL</span>
+                    <span x-show="currentLang === 'en'" style="display: none;">Welcome to theALL Church</span>
+                </h2>
+                <p class="text-sapphire-600 text-xs sm:text-sm font-light">
+                    <span x-show="currentLang === 'th'">เดินทางมาร่วมใจนมัสการและผูกพันกับเราที่ตั้งแคมปัสเชียงใหม่ หรือร่วมรับชมการถ่ายทอดสดแบบออนไลน์ได้ทั่วประเทศ</span>
+                    <span x-show="currentLang === 'en'" style="display: none;">Come join us physically at our main campus in Chiang Mai or tune in to our thriving online broadcast platform Sunday.</span>
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 items-stretch">
+                
+                <!-- Info details (Left 5-columns) -->
+                <div class="md:col-span-5 bg-white rounded-[32px] p-8 md:p-10 border border-pearl-200 shadow-premium flex flex-col justify-between">
+                    <div class="space-y-6">
+                        <div class="bg-pearl-100 border border-gold-300 text-gold-700 w-14 h-14 rounded-2xl flex items-center justify-center">
+                            <i class="fa-solid fa-location-dot text-lg"></i>
+                        </div>
+                        <div class="space-y-2">
+                            <h3 class="font-serif font-semibold text-2xl text-sapphire-900">Chiang Mai Campus</h3>
+                            <p class="text-sapphire-600 text-sm leading-relaxed font-light">
+                                <span x-show="currentLang === 'th'">ตั้งอยู่ที่เลขที่ 116, 33 หมู่ที่ 1 ถนนช่างเคี่ยน ตำบลช้างเผือก อำเภอเมืองเชียงใหม่ จังหวัดเชียงใหม่ 50300 (ใกล้มหาวิทยาลัยเทคโนโลยีราชมงคลล้านนา)</span>
+                                <span x-show="currentLang === 'en'" style="display: none;">Located at 116, 33 Moo 1 Chang Khian Road, Chang Phueak Subdistrict, Mueang Chiang Mai District, Chiang Mai 50300 (Near Rajamangala University of Technology Lanna)</span>
+                            </p>
+                        </div>
+                        
+                        <div class="space-y-3.5 pt-2 text-xs text-sapphire-700 font-medium">
+                            <p class="flex items-center">
+                                <i class="fa-regular fa-clock text-gold-700 w-6 text-sm mr-2.5"></i> 
+                                <span x-show="currentLang === 'th'">วันอาทิตย์: นมัสการ 10:00 น. | กาแฟ 09:30 น.</span>
+                                <span x-show="currentLang === 'en'" style="display: none;">Sundays: Worship Service at 10:00 AM | Coffee & fellowship at 09:30 AM</span>
+                            </p>
+                            <p class="flex items-center">
+                                <i class="fa-solid fa-phone text-gold-700 w-6 text-sm mr-2.5"></i> 
+                                <span x-show="currentLang === 'th'">088-141-2037 (คุณโอฬาริก)</span>
+                                <span x-show="currentLang === 'en'" style="display: none;">088-141-2037 (Pastor Olarik)</span>
+                            </p>
+                            <p class="flex items-center"><i class="fa-regular fa-envelope text-gold-700 w-6 text-sm mr-2.5"></i> info@theallchurch.org</p>
+                        </div>
+                    </div>
+                    
+                    <div class="pt-8 space-y-4">
+                        <a href="https://maps.google.com/?q=18.812328,98.956891" target="_blank" class="w-full text-center bg-sapphire-900 hover:bg-gold-500 border border-gold-500/20 text-white hover:text-sapphire-950 font-bold py-4 px-4 rounded-full text-xs uppercase tracking-widest transition-all duration-500 flex items-center justify-center gap-2 shadow-md">
+                            <i class="fa-solid fa-map-location-dot text-gold-500"></i> 
+                            <span x-show="currentLang === 'th'">ขอเส้นทางด่วน</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">Get Quick Directions</span>
+                        </a>
+                        <button @click="modalOpen = true; modalType = 'live'" class="w-full text-center bg-pearl-100 hover:bg-pearl-200 text-sapphire-800 font-semibold py-4 px-4 rounded-full text-xs uppercase tracking-widest transition-all duration-300 flex items-center justify-center gap-2 border border-pearl-200">
+                            <i class="fa-solid fa-laptop text-sapphire-500"></i> 
+                            <span x-show="currentLang === 'th'">เข้าร่วมผ่านช่องทางออนไลน์</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">Join via Online Campus</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Google Maps Embed Representation (Right 7-columns) -->
+                <div class="md:col-span-7 bg-white rounded-[32px] overflow-hidden border border-pearl-200 shadow-premium p-4 flex flex-col justify-between min-h-[400px]">
+                    <div class="w-full h-full rounded-[24px] overflow-hidden relative border border-pearl-100 bg-pearl-100 flex-1">
+                        <!-- Simulated Luxury map grid with real coordination -->
+                        <div class="absolute inset-0 bg-[radial-gradient(#d4af37_1px,transparent_1px)] [background-size:20px_20px] opacity-10"></div>
+                        
+                        <!-- Real Custom Google Maps Embed Frame for maximum elegance -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m13!1m11!1m3!1d15110!2d98.956891!3d18.812328!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTjCsDQ4JzQ0LjQiTiA5OMKwNTcnMjQuOCJF!5e0!3m2!1sth!2sth!4v1680000000000!5m2!1sth!2sth" 
+                            class="w-full h-full border-0 absolute inset-0 z-10" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                        
+                        <!-- Floating custom coordinates overlay -->
+                        <div class="absolute bottom-4 left-4 right-4 z-20 bg-sapphire-900/90 backdrop-blur-md border border-gold-500/20 rounded-2xl p-4 text-white text-xs space-y-1">
+                            <p class="font-bold text-gold-500 flex items-center gap-1.5"><i class="fa-solid fa-compass"></i> theALL Coordinates</p>
+                            <p class="font-light text-pearl-100">
+                                <span x-show="currentLang === 'th'">ถนนช่างเคี่ยน (ห่างจากแยกรินคำ / เมญ่า ช้อปปิ้งเซ็นเตอร์ เพียง 5 นาที)</span>
+                                <span x-show="currentLang === 'en'" style="display: none;">Chang Khian Road (Only 5 minutes from Rin Kham Intersection / MAYA Shopping Mall)</span>
+                            </p>
+                            <p class="text-[10px] text-pearl-300">ถ.ช่างเคี่ยน, ต.ช้างเผือก, อ.เมืองเชียงใหม่, จ.เชียงใหม่ 50300</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 🟢 FOOTER -->
+    <footer class="bg-sapphire-900 text-pearl-100 pt-24 pb-12 relative overflow-hidden border-t border-gold-500/10">
+        <div class="max-w-7xl mx-auto px-6 sm:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 pb-20 border-b border-sapphire-800/60">
+                
+                <!-- Ministry Identity -->
+                <div class="lg:col-span-5 space-y-6">
+                    <a href="#" class="flex items-center gap-3.5">
+                        <div class="border border-gold-500/30 bg-sapphire-950 text-gold-500 w-10 h-10 rounded-xl flex items-center justify-center">
+                            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="font-serif font-semibold text-xl tracking-wide text-white">theALL</span>
+                            <span class="block text-[8px] tracking-[0.3em] text-sapphire-400 uppercase font-extrabold">Christian Church</span>
+                        </div>
+                    </a>
+                    <p class="text-sapphire-200 text-sm font-light leading-relaxed max-w-sm">
+                        <span x-show="currentLang === 'th'">คริสตจักร theALL มุ่งเน้นการสร้างชุมชนที่มีพลวัต เปี่ยมล้นด้วยความสัมพันธ์ที่แท้จริง และส่งเสริมการเติบโตฝ่ายวิญญาณในการดำเนินชีวิตประจำวันของคริสเตียนยุคใหม่</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">theALL Church focuses on building a dynamic, vibrant community filled with authentic relationships, and promoting healthy spiritual growth in modern daily life.</span>
+                    </p>
+                    <div class="flex items-center gap-3 pt-2">
+                        <a href="https://facebook.com/theAllChurch" target="_blank" class="w-10 h-10 rounded-full bg-sapphire-950 text-sapphire-300 hover:text-gold-500 hover:bg-gold-500/10 flex items-center justify-center transition-all shadow-md"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://instagram.com/theAllChurch" target="_blank" class="w-10 h-10 rounded-full bg-sapphire-950 text-sapphire-300 hover:text-gold-500 hover:bg-gold-500/10 flex items-center justify-center transition-all shadow-md"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://youtube.com/theAllChurch" target="_blank" class="w-10 h-10 rounded-full bg-sapphire-950 text-sapphire-300 hover:text-gold-500 hover:bg-gold-500/10 flex items-center justify-center transition-all shadow-md"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="https://tiktok.com/@theAllChurch" target="_blank" class="w-10 h-10 rounded-full bg-sapphire-950 text-sapphire-300 hover:text-gold-500 hover:bg-gold-500/10 flex items-center justify-center transition-all shadow-md"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <!-- Opening details & Hours -->
+                <div class="lg:col-span-3 space-y-6">
+                    <h4 class="text-white text-xs uppercase tracking-widest font-extrabold text-gold-500">
+                        <span x-show="currentLang === 'th'">กิจกรรมและติดต่อ</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Outreach & Hours</span>
+                    </h4>
+                    <ul class="space-y-4 text-xs font-light text-sapphire-200">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-pin mt-1 text-gold-500 flex-shrink-0"></i>
+                            <span>116, 33 หมู่ที่ 1 ถ. ช่างเคี่ยน ต.ช้างเผือก อ.เมืองเชียงใหม่ จ.เชียงใหม่ 50300</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-clock mt-1 text-gold-500 flex-shrink-0"></i>
+                            <span>
+                                <strong x-show="currentLang === 'th'">กิจกรรมประจำสัปดาห์:</strong>
+                                <strong x-show="currentLang === 'en'" style="display: none;">Weekly Activities:</strong>
+                                <br>
+                                <span x-show="currentLang === 'th'">
+                                    วันพุธ: กลุ่มแคร์ย่อย 19:30 น. <br>
+                                    วันเสาร์: บอร์ดเกม & ดนตรี 13:00 น. <br>
+                                    วันอาทิตย์: นมัสการหลัก 10:00 น.
+                                </span>
+                                <span x-show="currentLang === 'en'" style="display: none;">
+                                    Wednesdays: Life Care Cell 7:30 PM <br>
+                                    Saturdays: Games & Music 1:00 PM <br>
+                                    Sundays: Worship Service 10:00 AM
+                                </span>
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter Subscription -->
+                <div class="lg:col-span-4 space-y-6">
+                    <h4 class="text-white text-xs uppercase tracking-widest font-extrabold text-gold-500">
+                        <span x-show="currentLang === 'th'">จดหมายข่าวหนุนใจ</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Subscribe to Newsletter</span>
+                    </h4>
+                    <p class="text-xs font-light text-sapphire-200 leading-relaxed">
+                        <span x-show="currentLang === 'th'">ลงทะเบียนรับจดหมายข่าวเพื่อรับข้อพระคัมภีร์หนุนใจรายสัปดาห์ หัวข้อศึกษาพระคำ และสรุปกิจกรรมของ คริสตจักร theALL ส่งตรงถึงอีเมลของคุณ</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Sign up to receive encouraging weekly Bible devotions, study materials, and direct community activities updates from theALL Church.</span>
+                    </p>
+                    <form @submit.prevent="alert('Thank you for subscribing! / ขอขอบพระคุณสำหรับการติดตาม!')" class="flex gap-2">
+                        <input type="email" placeholder="Email address..." required class="flex-1 bg-sapphire-950 border border-sapphire-800/80 rounded-full px-5 py-3 text-xs focus:outline-none focus:ring-1 focus:ring-gold-500 text-white placeholder-sapphire-600">
+                        <button type="submit" class="bg-gold-500 hover:bg-gold-400 text-sapphire-950 font-bold px-6 py-3 rounded-full text-xs uppercase tracking-widest transition-colors flex items-center justify-center shadow-md">
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+
+            <!-- Bottom Footnote -->
+            <div class="pt-10 flex flex-col md:flex-row items-center justify-between text-[11px] text-sapphire-400 font-light gap-4">
+                <p>
+                    <span x-show="currentLang === 'th'">© 2026 คริสตจักร theALL เชียงใหม่. สงวนลิขสิทธิ์ทั้งหมด. นโยบายความเป็นส่วนตัว | ข้อตกลงการใช้บริการ</span>
+                    <span x-show="currentLang === 'en'" style="display: none;">© 2026 theALL Christian Church Chiang Mai. All rights reserved. Privacy Policy | Terms of Service</span>
+                </p>
+                <div class="flex items-center gap-6">
+                    <a href="#" class="hover:text-gold-500 transition-colors">
+                        <span x-show="currentLang === 'th'">หลักความเชื่อ</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Our Beliefs</span>
+                    </a>
+                    <a href="#" class="hover:text-gold-500 transition-colors">
+                        <span x-show="currentLang === 'th'">ทีมงานผู้นำ</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Leadership</span>
+                    </a>
+                    <a href="#" class="hover:text-gold-500 transition-colors">
+                        <span x-show="currentLang === 'th'">ติดต่อศิษยาภิบาล</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Contact Pastors</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 🟢 FLOATING PRAYER REQUEST WIDGET -->
+    <div class="fixed bottom-6 right-6 z-30" x-data="{ open: false }" id="floating-prayer-widget">
+        <!-- Floating Action Button -->
+        <button @click="open = !open" 
+                class="bg-sapphire-900 hover:bg-gold-500 text-white hover:text-sapphire-950 w-14 h-14 rounded-full flex items-center justify-center shadow-2xl hover:scale-105 transition-all duration-300 focus:outline-none border border-gold-500/20 shadow-gold-glow/10"
+                aria-label="Submit Prayer Request">
+            <i x-show="!open" class="fa-solid fa-hands-praying text-xl transition-all"></i>
+            <i x-show="open" class="fa-solid fa-xmark text-xl transition-all" style="display: none;"></i>
+        </button>
+
+        <!-- Widget Drawer Panel -->
+        <div x-show="open" 
+             x-transition:enter="transition ease-out duration-250"
+             x-transition:enter-start="opacity-0 translate-y-4 scale-95"
+             x-transition:enter-end="opacity-100 translate-y-0 scale-100"
+             x-transition:leave="transition ease-in duration-150"
+             x-transition:leave-start="opacity-100 translate-y-0 scale-100"
+             x-transition:leave-end="opacity-0 translate-y-4 scale-95"
+             class="absolute bottom-16 right-0 w-80 sm:w-96 bg-white border border-pearl-200 shadow-2xl rounded-[32px] p-6 z-20 space-y-4 text-sapphire-900" style="display: none;">
+            
+            <div class="flex items-center gap-3 border-b border-pearl-200/50 pb-3.5">
+                <div class="bg-pearl-100 border border-gold-300 text-gold-700 w-10 h-10 rounded-2xl flex items-center justify-center">
+                    <i class="fa-solid fa-heart-circle-bolt text-lg"></i>
+                </div>
+                <div>
+                    <h3 class="font-serif font-bold text-lg text-sapphire-950">
+                        <span x-show="currentLang === 'th'">หัวข้ออธิษฐานเผื่อ</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">How Can We Pray?</span>
+                    </h3>
+                    <p class="text-[9px] text-sapphire-400 uppercase tracking-widest font-extrabold">Prayer Request Widget</p>
+                </div>
+            </div>
+
+            <!-- Request Form -->
+            <div x-show="!prayerSubmitted">
+                <form @submit.prevent="prayerSubmitted = true" class="space-y-4">
+                    <p class="text-xs text-sapphire-600 font-light leading-relaxed">
+                        <span x-show="currentLang === 'th'">เราเชื่อในพลังแห่งการอธิษฐานร่วมกัน ศิษยาภิบาลและทีมงานอธิษฐานของคริสตจักรยินดีร่วมอธิษฐานเคียงข้างท่านในทุกๆ เรื่อง</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">We believe in the power of joint prayer. Our pastoral staff and prayer team pray over each request received weekly.</span>
+                    </p>
+                    <div>
+                        <label class="block text-[10px] font-extrabold text-sapphire-500 uppercase tracking-wider mb-1">
+                            <span x-show="currentLang === 'th'">ชื่อของคุณ (ไม่ระบุก็ได้)</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">Your Name (Optional)</span>
+                        </label>
+                        <input type="text" x-model="prayerForm.name" :placeholder="currentLang === 'th' ? 'ระบุชื่อของคุณ หรือปล่อยว่างเพื่อไม่เปิดเผยตัวตน' : 'Enter your name or leave blank for anonymous'" class="w-full bg-pearl-100 border border-pearl-200 rounded-xl px-4 py-3 text-xs focus:outline-none focus:ring-1 focus:ring-gold-500 text-sapphire-950">
+                    </div>
+                    <div>
+                        <label class="block text-[10px] font-extrabold text-sapphire-500 uppercase tracking-wider mb-1">
+                            <span x-show="currentLang === 'th'">เรื่องที่ต้องการให้อธิษฐานเผื่อ *</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">Your Prayer Request *</span>
+                        </label>
+                        <textarea rows="3" required x-model="prayerForm.request" :placeholder="currentLang === 'th' ? 'พิมพ์สิ่งที่คุณต้องการให้ทีมอธิษฐานอ้อนวอนต่อพระเจ้าเผื่อ...' : 'Type details of what you would like the team to pray for...'" class="w-full bg-pearl-100 border border-pearl-200 rounded-xl px-4 py-3 text-xs focus:outline-none focus:ring-1 focus:ring-gold-500 text-sapphire-950 placeholder-sapphire-400"></textarea>
+                    </div>
+                    <div>
+                        <label class="inline-flex items-center text-xs text-sapphire-600 font-light">
+                            <input type="checkbox" x-model="prayerForm.confidential" class="rounded border-pearl-200 text-gold-500 focus:ring-gold-500 mr-2.5">
+                            <span x-show="currentLang === 'th'">ต้องการเก็บความลับเป็นพิเศษกับศิษยาภิบาลเท่านั้น</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">Keep this strictly confidential with pastoral staff</span>
+                        </label>
+                    </div>
+                    <button type="submit" class="w-full bg-sapphire-900 hover:bg-gold-500 text-white hover:text-sapphire-950 font-bold py-3.5 rounded-xl text-xs uppercase tracking-widest transition-colors shadow-md border border-gold-500/20">
+                        <span x-show="currentLang === 'th'">ส่งคำขอคำอธิษฐาน</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Submit Prayer Request</span>
+                    </button>
+                </form>
+            </div>
+
+            <!-- Success screen -->
+            <div x-show="prayerSubmitted" class="text-center py-8 space-y-4 font-light animate-fade-in" style="display: none;">
+                <div class="text-gold-500 text-4xl"><i class="fa-solid fa-circle-check"></i></div>
+                <h4 class="font-serif font-semibold text-xl text-sapphire-950">
+                    <span x-show="currentLang === 'th'">รับเรื่องอธิษฐานแล้ว</span>
+                    <span x-show="currentLang === 'en'" style="display: none;">Request Received</span>
+                </h4>
+                <p class="text-xs text-sapphire-600 max-w-[280px] mx-auto leading-relaxed">
+                    <span x-show="currentLang === 'th'">ทีมงาน คริสตจักร theALL ได้รับคำขอของคุณแล้ว และเราจะรวมพลังอธิษฐานร่วมกันเพื่อพระพร ความหวัง และทางออกที่มาจากพระเจ้า</span>
+                    <span x-show="currentLang === 'en'" style="display: none;">Our prayer network has received your request and is interceding for you. May God bless you with comfort, healing, and peace.</span>
+                </p>
+                <button @click="prayerSubmitted = false; open = false" class="bg-pearl-100 hover:bg-pearl-200 text-sapphire-700 font-semibold px-6 py-2.5 rounded-full text-xs transition-colors border border-pearl-200">
+                    <span x-show="currentLang === 'th'">ปิดหน้าต่างนี้</span>
+                    <span x-show="currentLang === 'en'" style="display: none;">Close Panel</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 🟢 DYNAMIC DIALOG MODALS -->
+    <div x-show="modalOpen" 
+         class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-sapphire-950/80 backdrop-blur-sm"
+         x-transition:enter="transition ease-out duration-300"
+         x-transition:enter-start="opacity-0"
+         x-transition:enter-end="opacity-100"
+         x-transition:leave="transition ease-in duration-200"
+         x-transition:leave-start="opacity-100"
+         x-transition:leave-end="opacity-0"
+         style="display: none;"
+         id="dynamic-modal-overlay">
+        
+        <!-- Modal Frame Container -->
+        <div class="bg-white rounded-[36px] shadow-2xl w-full max-w-2xl overflow-hidden border border-pearl-200 transform transition-all relative text-sapphire-900"
+             @click.away="modalOpen = false"
+             id="modal-container">
+            
+            <!-- Close Button icon -->
+            <button @click="modalOpen = false" class="absolute top-6 right-6 text-sapphire-400 hover:text-sapphire-950 focus:outline-none z-10 w-8 h-8 rounded-full hover:bg-cream-100 flex items-center justify-center transition-colors">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <!-- MODAL TYPE 1: LIVE STREAM PLAYER POPUP -->
+            <div x-show="modalType === 'live'" id="modal-live">
+                <div class="aspect-video bg-sapphire-950 relative">
+                    <img src="https://images.unsplash.com/photo-1510519138101-570d1dca3d66?q=80&w=800" class="w-full h-full object-cover opacity-50">
+                    <div class="absolute inset-0 flex flex-col items-center justify-center text-white bg-sapphire-900/60 p-6 text-center space-y-4">
+                        <div class="bg-gold-500 text-sapphire-950 p-4 rounded-2xl animate-bounce shadow-xl cursor-pointer">
+                            <i class="fa-solid fa-play text-xl ml-1"></i>
+                        </div>
+                        <div>
+                            <span class="bg-red-600 text-white text-[9px] font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-2 inline-block">Broadcast Live Stream</span>
+                            <h3 class="font-serif font-bold text-2xl text-pearl-100">
+                                <span x-show="currentLang === 'th'">ถ่ายทอดสดผ่านทางออนไลน์</span>
+                                <span x-show="currentLang === 'en'" style="display: none;">Worship Live Stream</span>
+                            </h3>
+                            <p class="text-xs text-pearl-300 max-w-sm mt-1 leading-relaxed">
+                                <span x-show="currentLang === 'th'">สัมผัสประสบการณ์นมัสการเต็มเปี่ยมด้วยชีวิต รับฟังพระคำอธิษฐานสด และทักทายโฮสต์แชทของเราได้ตามอัธยาศัย</span>
+                                <span x-show="currentLang === 'en'" style="display: none;">Experience dynamic worship, live sermon teachings, and interact with our welcoming online hospitality hosts.</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-8 grid grid-cols-1 md:grid-cols-12 gap-8 bg-white">
+                    <div class="md:col-span-8 space-y-4">
+                        <h4 class="font-serif font-bold text-xl text-sapphire-950 flex items-center gap-2">
+                            <i class="fa-solid fa-comment-dots text-gold-700"></i> 
+                            <span x-show="currentLang === 'th'">ร่วมพูดคุยและสร้างความสัมพันธ์</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">Fellowship & Interactive Chat</span>
+                        </h4>
+                        <p class="text-xs text-sapphire-600 leading-relaxed font-light">
+                            <span x-show="currentLang === 'th'">เข้าร่วมถ่ายทอดสดอย่างเป็นทางการของ คริสตจักร theALL ผ่านสื่อช่องทางหลัก หรือรับฟังย้อนหลังเพื่อความสะดวกตามไลฟ์สไตล์ของคุณ</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">Connect on our media channels to interact with prayer partners, browse notes, or listen to full high-quality sermon archives.</span>
+                        </p>
+                        <div class="flex gap-4">
+                            <a href="https://youtube.com/theAllChurch" target="_blank" class="flex-1 bg-sapphire-900 hover:bg-gold-500 text-white hover:text-sapphire-950 py-3.5 px-4 rounded-full text-xs uppercase tracking-widest font-semibold transition-all flex items-center justify-center gap-1.5 shadow-md border border-gold-500/20">
+                                <i class="fa-brands fa-youtube text-red-500"></i> YouTube Live
+                            </a>
+                            <a href="https://facebook.com/theAllChurch" target="_blank" class="flex-1 bg-pearl-100 hover:bg-pearl-200 border border-pearl-200 text-sapphire-800 py-3.5 px-4 rounded-full text-xs uppercase tracking-widest font-semibold transition-all flex items-center justify-center gap-1.5">
+                                <i class="fa-brands fa-facebook text-blue-600"></i> Facebook Live
+                            </a>
+                        </div>
+                    </div>
+                    <div class="md:col-span-4 bg-pearl-100 rounded-3xl p-6 flex flex-col justify-center items-center text-center border border-pearl-200/50">
+                        <span class="text-[9px] font-bold text-gold-700 uppercase tracking-widest mb-1">Service Time</span>
+                        <p class="text-xl font-bold text-sapphire-950">10:00 น.</p>
+                        <p class="text-[10px] text-sapphire-500 mt-1 leading-relaxed">
+                            <span x-show="currentLang === 'th'">บันทึกบทเรียนย้อนหลังพร้อมรับชมทันทีหลังการเทศนาเสร็จสิ้น</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">Archived media accessible post broadcast.</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MODAL TYPE 2: PLAN YOUR VISIT (VIP PASS) -->
+            <div x-show="modalType === 'visit'" class="p-8 md:p-10 space-y-6" id="modal-visit">
+                <div class="flex items-center gap-3.5 pb-5 border-b border-pearl-200/50">
+                    <div class="bg-pearl-100 border border-gold-300 text-gold-700 w-12 h-12 rounded-2xl flex items-center justify-center">
+                        <i class="fa-solid fa-address-card text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-serif font-bold text-2xl text-sapphire-950">
+                            <span x-show="currentLang === 'th'">ลงทะเบียนต้อนรับ VIP ครั้งแรก</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">Plan Your VIP Sunday Visit</span>
+                        </h3>
+                        <p class="text-[10px] text-sapphire-400 uppercase tracking-widest font-extrabold">Plan Your Sunday Visit Pass</p>
+                    </div>
+                </div>
+
+                <div x-show="!visitSubmitted">
+                    <form @submit.prevent="visitSubmitted = true" class="space-y-4">
+                        <p class="text-xs text-sapphire-600 font-light leading-relaxed">
+                            <span x-show="currentLang === 'th'">บอกข้อมูลเล็กๆ น้อยๆ แก่เรา เพื่อให้ทีมโฮสต์ของเราได้จัดเตรียมการต้อนรับอย่างอบอุ่นสูงสุด จัดส่งข้อมูลที่จอดรถ และเตรียมของที่ระลึกพิเศษสำหรับคุณโดยเฉพาะ</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">Provide simple coordination details so our host ministry team can prepare a special welcome gift, designate an experienced guide, and secure reserved parking space for your family.</span>
+                        </p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-[10px] font-extrabold text-sapphire-500 uppercase tracking-wider mb-1">
+                                    <span x-show="currentLang === 'th'">ชื่อ-นามสกุล *</span>
+                                    <span x-show="currentLang === 'en'" style="display: none;">Full Name *</span>
+                                </label>
+                                <input type="text" required x-model="visitForm.name" :placeholder="currentLang === 'th' ? 'ป้อนชื่อและนามสกุลของคุณ' : 'Enter your name'" class="w-full bg-pearl-100 border border-pearl-200 rounded-xl px-4 py-3 text-xs focus:outline-none focus:ring-1 focus:ring-gold-500 text-sapphire-950">
+                            </div>
+                            <div>
+                                <label class="block text-[10px] font-extrabold text-sapphire-500 uppercase tracking-wider mb-1">
+                                    <span x-show="currentLang === 'th'">เบอร์ติดต่อ *</span>
+                                    <span x-show="currentLang === 'en'" style="display: none;">Mobile Number *</span>
+                                </label>
+                                <input type="tel" required x-model="visitForm.phone" placeholder="08x-xxx-xxxx" class="w-full bg-pearl-100 border border-pearl-200 rounded-xl px-4 py-3 text-xs focus:outline-none focus:ring-1 focus:ring-gold-500 text-sapphire-950">
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-[10px] font-extrabold text-sapphire-500 uppercase tracking-wider mb-1">
+                                    <span x-show="currentLang === 'th'">สโมสรที่สนใจร่วมเป็นพิเศษ *</span>
+                                    <span x-show="currentLang === 'en'" style="display: none;">Club of Interest *</span>
+                                </label>
+                                <select required x-model="visitForm.club" class="w-full bg-pearl-100 border border-pearl-200 rounded-xl px-4 py-3 text-xs focus:outline-none focus:ring-1 focus:ring-gold-500 text-sapphire-700">
+                                    <option value="" x-show="currentLang === 'th'">-- กรุณาเลือกคลับที่คุณสนใจ --</option>
+                                    <option value="" x-show="currentLang === 'en'" style="display: none;">-- Select Club of Interest --</option>
+                                    <option value="music" x-show="currentLang === 'th'">Music Club (คลับดนตรีและนมัสการ)</option>
+                                    <option value="music" x-show="currentLang === 'en'" style="display: none;">Music Club (Worship & Instruments)</option>
+                                    <option value="games" x-show="currentLang === 'th'">Board Games (คลับบอร์ดเกม)</option>
+                                    <option value="games" x-show="currentLang === 'en'" style="display: none;">Board Games Club (Fun & Fellowship)</option>
+                                    <option value="languages" x-show="currentLang === 'th'">Languages Club (ฝึกฝนภาษาเพื่อการสื่อสาร)</option>
+                                    <option value="languages" x-show="currentLang === 'en'" style="display: none;">Languages Club (Practice speaking free)</option>
+                                    <option value="sports" x-show="currentLang === 'th'">Sports & Outing (กิจกรรมกีฬาและปิกนิก)</option>
+                                    <option value="sports" x-show="currentLang === 'en'" style="display: none;">Sports & Outing (Football, Hiking)</option>
+                                    <option value="bible" x-show="currentLang === 'th'">Bible Study & Life Care (กลุ่มศึกษาพระคัมภีร์)</option>
+                                    <option value="bible" x-show="currentLang === 'en'" style="display: none;">Bible Study & Life Care Cell</option>
+                                    <option value="none" x-show="currentLang === 'th'">สนใจมาร่วมรอบนมัสการทั่วไปอย่างเดียว</option>
+                                    <option value="none" x-show="currentLang === 'en'" style="display: none;">Only attending general Worship Service</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-[10px] font-extrabold text-sapphire-500 uppercase tracking-wider mb-1">
+                                    <span x-show="currentLang === 'th'">จำนวนผู้มาร่วมงานด้วย *</span>
+                                    <span x-show="currentLang === 'en'" style="display: none;">Number of Attendees *</span>
+                                </label>
+                                <select required x-model="visitForm.attendees" class="w-full bg-pearl-100 border border-pearl-200 rounded-xl px-4 py-3 text-xs focus:outline-none focus:ring-1 focus:ring-gold-500 text-sapphire-700">
+                                    <option value="1" x-show="currentLang === 'th'">มาคนเดียว (1 ท่าน)</option>
+                                    <option value="1" x-show="currentLang === 'en'" style="display: none;">Only me (1 person)</option>
+                                    <option value="2">2 <span x-show="currentLang === 'th'">ท่าน</span><span x-show="currentLang === 'en'" style="display: none;">people</span></option>
+                                    <option value="3">3 <span x-show="currentLang === 'th'">ท่าน</span><span x-show="currentLang === 'en'" style="display: none;">people</span></option>
+                                    <option value="4">4 <span x-show="currentLang === 'th'">ท่าน</span><span x-show="currentLang === 'en'" style="display: none;">people</span></option>
+                                    <option value="5_more" x-show="currentLang === 'th'">5 ท่านขึ้นไป (เป็นกลุ่มคณะหรือครอบครัว)</option>
+                                    <option value="5_more" x-show="currentLang === 'en'" style="display: none;">5 or more (Group / Family)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="inline-flex items-center text-xs text-sapphire-600 font-light">
+                                <input type="checkbox" x-model="visitForm.kids" class="rounded border-pearl-200 text-gold-500 focus:ring-gold-500 mr-2.5">
+                                <span x-show="currentLang === 'th'">มาร่วมพร้อมลูกหลาน/เด็กเล็ก (เราจะได้เตรียมพื้นที่กิจกรรมและของขวัญสำหรับเด็ก)</span>
+                                <span x-show="currentLang === 'en'" style="display: none;">Visiting with children (We'll prepare kids welcome packet and snacks)</span>
+                            </label>
+                        </div>
+                        <button type="submit" class="w-full bg-sapphire-900 hover:bg-gold-500 text-white hover:text-sapphire-950 font-bold py-4 rounded-xl text-xs uppercase tracking-widest transition-colors shadow-lg mt-2 border border-gold-500/20 shadow-gold-glow/5">
+                            <span x-show="currentLang === 'th'">ยืนยันและรับสิทธิ์ต้อนรับระดับ VIP PASS</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">Confirm My VIP Visit Pass</span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- VIP Ticket Success Screen -->
+                <div x-show="visitSubmitted" class="text-center py-10 space-y-5" style="display: none;">
+                    <div class="text-gold-500 text-5xl"><i class="fa-solid fa-circle-check"></i></div>
+                    <h4 class="font-serif font-semibold text-2xl text-sapphire-950">
+                        <span x-show="currentLang === 'th'">บัตร VIP Pass ของคุณพร้อมแล้ว!</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Your VIP Pass is Ready!</span>
+                    </h4>
+                    <p class="text-xs text-sapphire-600 font-light max-w-md mx-auto leading-relaxed">
+                        <span x-show="currentLang === 'th'">ยินดีต้อนรับสู่ครอบครัว theALL! ระบบได้รับข้อมูลผู้มาเยือนเรียบร้อยแล้ว ทีมงานต้อนรับของเราจะติดต่อยืนยันคุณเพื่อมอบข้อมูลการจอดรถและเส้นทางโดยละเอียด เมื่อคุณมาถึงวันอาทิตย์นี้ เพียงแจ้งชื่อของคุณที่ซุ้มต้อนรับส่วนบุคคลเพื่อรับของที่ระลึกสุดประทับใจได้ทันที!</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">We are so excited to welcome you to theALL Church! Our hospitality host team will contact you shortly with parking details and coordinates. Present this digital ticket at our welcome booth on Sunday for your VIP gift packet!</span>
+                    </p>
+                    
+                    <!-- Simulating Pass Details -->
+                    <div class="bg-pearl-100 border border-gold-300 rounded-[24px] p-6 max-w-sm mx-auto text-left space-y-3 font-mono text-xs text-sapphire-800 shadow-sm relative">
+                        <div class="absolute -right-3 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-white border-l border-gold-300"></div>
+                        <div class="absolute -left-3 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-white border-r border-gold-300"></div>
+                        <div class="border-b border-pearl-200 pb-3 text-center">
+                            <span class="font-serif font-bold text-sm tracking-wide text-sapphire-900">theALL CHURCH VIP PASS</span>
+                            <span class="block text-[8px] text-sapphire-400 mt-0.5">EXCLUSIVE GUEST TICKET</span>
+                        </div>
+                        <div class="space-y-1">
+                            <p><span class="text-[9px] text-sapphire-400">GUEST NAME:</span> <span class="font-bold text-sapphire-900" x-text="visitForm.name"></span></p>
+                            <p><span class="text-[9px] text-sapphire-400">PHONE CONTACT:</span> <span class="font-bold text-sapphire-900" x-text="visitForm.phone"></span></p>
+                            <p><span class="text-[9px] text-sapphire-400">SELECTED CLUB:</span> <span class="font-bold text-sapphire-900 uppercase" x-text="visitForm.club"></span></p>
+                            <p>
+                                <span class="text-[9px] text-sapphire-400">ATTENDEES:</span> 
+                                <span class="font-bold text-sapphire-900" x-text="visitForm.attendees"></span> 
+                                <span x-show="currentLang === 'th'">ท่าน</span><span x-show="currentLang === 'en'" style="display: none;">guest(s)</span>
+                            </p>
+                        </div>
+                        <div class="border-t border-pearl-200 pt-3 text-center text-[9px] text-gold-700 tracking-widest uppercase font-bold">
+                            SUNDAY SERVICE • 10:00 AM • CHIANG MAI
+                        </div>
+                    </div>
+
+                    <button @click="visitSubmitted = false; modalOpen = false" class="bg-sapphire-900 hover:bg-gold-500 text-white hover:text-sapphire-950 font-bold px-8 py-3 rounded-full text-xs uppercase tracking-widest transition-colors shadow-md border border-gold-500/20">
+                        <span x-show="currentLang === 'th'">เสร็จสิ้น / ปิดหน้านี้</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Done / Close Pass</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- MODAL TYPE 3: SECURED GIVING DETAILS -->
+            <div x-show="modalType === 'give'" class="p-8 md:p-10 space-y-6" id="modal-give">
+                <div class="flex items-center gap-3.5 pb-5 border-b border-pearl-200/50">
+                    <div class="bg-pearl-100 border border-gold-300 text-gold-700 w-12 h-12 rounded-2xl flex items-center justify-center">
+                        <i class="fa-solid fa-receipt text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-serif font-bold text-2xl text-sapphire-950">
+                            <span x-show="currentLang === 'th'">ถวายทรัพย์ออนไลน์ที่ปลอดภัย</span>
+                            <span x-show="currentLang === 'en'" style="display: none;">Secure Online Generosity</span>
+                        </h3>
+                        <p class="text-[10px] text-sapphire-400 uppercase tracking-widest font-extrabold">Secure Online Generosity Portal</p>
+                    </div>
+                </div>
+
+                <!-- Tabs header -->
+                <div class="flex border-b border-pearl-200">
+                    <button @click="activeTab = 'promptpay'" :class="activeTab === 'promptpay' ? 'border-b-2 border-gold-500 text-sapphire-950 font-bold' : 'text-sapphire-400 hover:text-sapphire-700'" class="flex-1 py-3 text-center text-xs uppercase tracking-wider font-semibold transition-all">
+                        <i class="fa-solid fa-qrcode mr-1 text-gold-500"></i> PromptPay QR Code
+                    </button>
+                    <button @click="activeTab = 'bank'" :class="activeTab === 'bank' ? 'border-b-2 border-gold-500 text-sapphire-950 font-bold' : 'text-sapphire-400 hover:text-sapphire-700'" class="flex-1 py-3 text-center text-xs uppercase tracking-wider font-semibold transition-all">
+                        <i class="fa-solid fa-university mr-1 text-gold-500"></i> 
+                        <span x-show="currentLang === 'th'">โอนบัญชีธนาคาร</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Bank Account</span>
+                    </button>
+                </div>
+
+                <!-- Tab contents -->
+                <div class="space-y-4 text-xs text-sapphire-600 leading-relaxed font-light py-4">
+                    
+                    <!-- 1. PromptPay Content -->
+                    <div x-show="activeTab === 'promptpay'" class="space-y-4">
+                        <div class="bg-pearl-100 rounded-[28px] p-6 border border-pearl-200 space-y-4 text-center max-w-sm mx-auto shadow-sm">
+                            <h4 class="font-serif font-bold text-base text-sapphire-950 flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-qrcode text-gold-700"></i> 
+                                <span x-show="currentLang === 'th'">สแกนเพื่อถวายทรัพย์ / ทศางค์</span>
+                                <span x-show="currentLang === 'en'" style="display: none;">Scan to Tithe / Give General Offerings</span>
+                            </h4>
+                            <p class="text-[11px] text-sapphire-600 font-light">
+                                <span x-show="currentLang === 'th'">สามารถสแกนสัญลักษณ์พร้อมเพย์ด้านล่างนี้ ผ่านแอปพลิเคชันธนาคารบนมือถือของคุณเพื่อทำธุรกรรมถวายโดยตรงได้อย่างสะดวกปลอดภัย</span>
+                                <span x-show="currentLang === 'en'" style="display: none;">Scan this PromptPay QR code using your standard mobile banking application to tithe or give securely.</span>
+                            </p>
+                            
+                            <!-- PromptPay QR Grid layout -->
+                            <div class="bg-white border border-pearl-200 p-4 rounded-[20px] max-w-[170px] mx-auto shadow-sm">
+                                <div class="w-36 h-36 border border-pearl-100 flex items-center justify-center bg-pearl-50">
+                                    <!-- A mock representing precise elegant QR details -->
+                                    <div class="relative w-full h-full p-2 flex flex-col justify-between items-center bg-white">
+                                        <i class="fa-solid fa-qrcode text-7xl text-sapphire-800"></i>
+                                        <span class="text-[8px] font-bold text-sapphire-400 uppercase tracking-widest">theALL PROMPTPAY</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="text-center font-bold text-xs text-sapphire-950 space-y-1">
+                                <p>PromptPay ID: <span class="text-gold-700 font-mono">088-141-2037</span></p>
+                                <p class="text-[9px] font-normal text-sapphire-400">
+                                    <span x-show="currentLang === 'th'">บัญชีอย่างเป็นทางการ: คริสตจักรเดอะออล</span>
+                                    <span x-show="currentLang === 'en'" style="display: none;">Official Account: theALL Christian Church</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2. Bank Wire Content -->
+                    <div x-show="activeTab === 'bank'" class="space-y-4">
+                        <div class="bg-pearl-100 border border-pearl-200 rounded-[28px] p-6 space-y-4">
+                            <h4 class="font-serif font-bold text-base text-sapphire-950 flex items-center gap-2">
+                                <i class="fa-solid fa-building-columns text-gold-700"></i> 
+                                <span x-show="currentLang === 'th'">รายละเอียดบัญชีธนาคารของคริสตจักร</span>
+                                <span x-show="currentLang === 'en'" style="display: none;">Official Church Bank Accounts</span>
+                            </h4>
+                            <p class="text-[11px] text-sapphire-600 font-light">
+                                <span x-show="currentLang === 'th'">ท่านสามารถโอนเงินเพื่อถวายสิบลด (ทศางค์) หรือถวายทั่วไป รวมถึงพันธกิจสร้างคริสตจักรได้โดยการโอนเข้าบัญชีธนาคารอย่างเป็นทางการดังต่อไปนี้:</span>
+                                <span x-show="currentLang === 'en'" style="display: none;">You can transfer funds to theALL Christian Church's official bank accounts for general offering, tithes, or building projects:</span>
+                            </p>
+                            
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs font-light text-sapphire-800 mt-2">
+                                <div class="bg-white p-4 rounded-2xl border border-pearl-200 shadow-sm space-y-1">
+                                    <p class="text-[9px] text-sapphire-400 font-bold uppercase tracking-wider">
+                                        <span x-show="currentLang === 'th'">บัญชีพันธกิจหลัก (ทศางค์ / ถวายทั่วไป):</span>
+                                        <span x-show="currentLang === 'en'" style="display: none;">Main Ministry (Tithe / General offering):</span>
+                                    </p>
+                                    <p class="font-bold text-sapphire-950">ธนาคารกสิกรไทย (Kasikorn Bank)</p>
+                                    <p class="font-mono text-base tracking-wider font-bold text-gold-700">088-1-41203-7</p>
+                                    <p class="text-[10px] text-sapphire-500">
+                                        <span x-show="currentLang === 'th'">ชื่อบัญชี: คริสตจักรเดอะออล</span>
+                                        <span x-show="currentLang === 'en'" style="display: none;">A/C Name: theALL Christian Church</span>
+                                    </p>
+                                </div>
+                                <div class="bg-white p-4 rounded-2xl border border-pearl-200 shadow-sm space-y-1">
+                                    <p class="text-[9px] text-sapphire-400 font-bold uppercase tracking-wider">
+                                        <span x-show="currentLang === 'th'">บัญชีพันธกิจสังคมและช่วยเหลือวิกฤต:</span>
+                                        <span x-show="currentLang === 'en'" style="display: none;">Social Relief & Mercy Outreach:</span>
+                                    </p>
+                                    <p class="font-bold text-sapphire-950">ธนาคารไทยพาณิชย์ (SCB Bank)</p>
+                                    <p class="font-mono text-base tracking-wider font-bold text-gold-700">402-3-88902-1</p>
+                                    <p class="text-[10px] text-sapphire-500">
+                                        <span x-show="currentLang === 'th'">ชื่อบัญชี: คริสตจักรเดอะออล</span>
+                                        <span x-show="currentLang === 'en'" style="display: none;">A/C Name: theALL Christian Church</span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="pt-4 border-t border-pearl-200 flex justify-end">
+                    <button @click="modalOpen = false" class="bg-sapphire-900 hover:bg-gold-500 text-white hover:text-sapphire-950 font-bold px-6 py-2.5 rounded-full text-xs uppercase tracking-wider transition-colors shadow-md border border-gold-500/20">
+                        <span x-show="currentLang === 'th'">เสร็จสิ้นการถวาย / ปิดหน้าต่างนี้</span>
+                        <span x-show="currentLang === 'en'" style="display: none;">Done / Close Panel</span>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
